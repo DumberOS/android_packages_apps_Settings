@@ -5122,4 +5122,6 @@
     <string name="content_protection_preference_subpage_info" msgid="6890886357653365489"></string>
     <string name="accessibility_setup_password_complete" msgid="6358749253318369077">"ಪಾಸ್‌ವರ್ಡ್ ಅನ್ನು ಈಗ ಸೆಟಪ್ ಮಾಡಲಾಗಿದೆ"</string>
     <string name="show_stylus_pointer_icon" msgid="1010583689203665786">"ಹೋವರ್ ಮಾಡುವಾಗ ಪಾಯಿಂಟರ್ ಅನ್ನು ತೋರಿಸಿ"</string>
+    <string name="lockscreen_disable_touch_title">ಟಚ್ ಇನ್‌ಪುಟ್ ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಿ</string>
+    <string name="lockscreen_disable_touch_summary">ಟಚ್ ಇನ್‌ಪುಟ್ ಕೆಲಸ ಮಾಡುವ ಮೊದಲು ಕೀಪ್ಯಾಡ್‌ನಿಂದ ಫೋನ್ ಅನ್‌ಲಾಕ್ ಮಾಡಿ</string>
 </resources>

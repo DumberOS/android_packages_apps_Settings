@@ -5122,4 +5122,6 @@
     <string name="content_protection_preference_subpage_info" msgid="6890886357653365489"></string>
     <string name="accessibility_setup_password_complete" msgid="6358749253318369077">"Одоо нууц үг тохируулсан"</string>
     <string name="show_stylus_pointer_icon" msgid="1010583689203665786">"Зөөх үед заагчийг харуулах"</string>
+    <string name="lockscreen_disable_touch_title">Мэдрэгчийн оролтыг идэвхгүй болгох</string>
+    <string name="lockscreen_disable_touch_summary">Мэдрэгчийн оролт ажиллахаас өмнө утасны түгжээг гарын салаагаар нээнэ үү</string>
 </resources>

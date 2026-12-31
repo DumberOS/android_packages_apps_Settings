@@ -5122,4 +5122,6 @@
     <string name="content_protection_preference_subpage_info" msgid="6890886357653365489"></string>
     <string name="accessibility_setup_password_complete" msgid="6358749253318369077">"പാസ്‌വേഡ് ഇപ്പോൾ സജ്ജീകരിച്ചിരിക്കുന്നു"</string>
     <string name="show_stylus_pointer_icon" msgid="1010583689203665786">"ഹോവർ ചെയ്യുമ്പോൾ പോയിന്റർ കാണിക്കുക"</string>
+    <string name="lockscreen_disable_touch_title">ടച്ച് ഇൻപുട്ട് പ്രവർത്തനരഹിതമാക്കുക</string>
+    <string name="lockscreen_disable_touch_summary">ടച്ച് ഇൻപുട്ട് പ്രവർത്തിക്കുന്നതിന് മുമ്പ് കീപാഡ് ഉപയോഗിച്ച് ഫോൺ അൺലോക്ക് ചെയ്യുക</string>
 </resources>

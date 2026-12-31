@@ -109,4 +109,6 @@
     <string name="battery_voltage">Foltedd</string>
     <string name="battery_charge_counter_summary">%1$d mAh</string>
     <string name="battery_design_capacity">Capasiti dylunio</string>
+    <string name="lockscreen_disable_touch_title">Analluogi mewnbwn cyffwrdd</string>
+    <string name="lockscreen_disable_touch_summary">Datgloi’r ffôn gyda’r bysellbad cyn i fewnbwn cyffwrdd weithio</string>
 </resources>

@@ -123,4 +123,6 @@
     <string name="battery_design_capacity_summary">%1$d mAh</string>
     <string name="battery_maximum_capacity">Cumas uasta</string>
     <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
+    <string name="lockscreen_disable_touch_title">Díchumasaigh ionchur tadhaill</string>
+    <string name="lockscreen_disable_touch_summary">Díghlasáil an fón leis an eochaircheap sula n-oibríonn ionchur tadhaill</string>
 </resources>

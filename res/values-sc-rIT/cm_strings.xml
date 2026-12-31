@@ -104,4 +104,6 @@
     <string name="battery_design_capacity_summary">%1$d mAh</string>
     <string name="battery_maximum_capacity">Capatzidade màssima</string>
     <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
+    <string name="lockscreen_disable_touch_title">Disativa s’ingressu tàtile</string>
+    <string name="lockscreen_disable_touch_summary">Sbloca su telèfonu cun su tecladu prima chi s’ingressu tàtile funzioni</string>
 </resources>

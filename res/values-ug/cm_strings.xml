@@ -120,4 +120,6 @@
     <string name="battery_design_capacity_summary">%1$d mAh</string>
     <string name="battery_maximum_capacity">ئەڭ چوڭ سىغىمى</string>
     <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
+    <string name="lockscreen_disable_touch_title">سەزگۈ كىرگۈزۈشنى چەكلەش</string>
+    <string name="lockscreen_disable_touch_summary">سەزگۈ كىرگۈزۈش ئىشلىشىدىن بۇرۇن تېلېفوننى كۇنۇپكا تاختىسى بىلەن قۇلۇپتىن ئېچىڭ</string>
 </resources>

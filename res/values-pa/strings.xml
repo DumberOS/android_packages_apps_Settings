@@ -5122,4 +5122,6 @@
     <string name="content_protection_preference_subpage_info" msgid="6890886357653365489"></string>
     <string name="accessibility_setup_password_complete" msgid="6358749253318369077">"ਹੁਣ ਪਾਸਵਰਡ ਸੈੱਟ ਹੋ ਗਿਆ ਹੈ"</string>
     <string name="show_stylus_pointer_icon" msgid="1010583689203665786">"ਕਰਸਰ ਘੁਮਾਉਣ ਦੌਰਾਨ ਪੁਆਇੰਟ ਦਿਖਾਓ"</string>
+    <string name="lockscreen_disable_touch_title">ਟੱਚ ਇਨਪੁਟ ਅਯੋਗ ਕਰੋ</string>
+    <string name="lockscreen_disable_touch_summary">ਟੱਚ ਇਨਪੁਟ ਕੰਮ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਕੀપੈਡ ਨਾਲ ਫ਼ੋਨ ਅਨਲੌਕ ਕਰੋ</string>
 </resources>

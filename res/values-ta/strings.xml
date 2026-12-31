@@ -5122,4 +5122,6 @@
     <string name="content_protection_preference_subpage_info" msgid="6890886357653365489"></string>
     <string name="accessibility_setup_password_complete" msgid="6358749253318369077">"கடவுச்சொல் இப்போது அமைக்கப்பட்டது"</string>
     <string name="show_stylus_pointer_icon" msgid="1010583689203665786">"மேலே கொண்டுசெல்லும்போது பாயிண்ட்டரைக் காட்டு"</string>
+    <string name="lockscreen_disable_touch_title">தொடு உள்ளீட்டை முடக்கு</string>
+    <string name="lockscreen_disable_touch_summary">தொடு உள்ளீடு செயல்படும் முன் விசைப்பலகையால் தொலைபேசியைத் திறக்கவும்</string>
 </resources>

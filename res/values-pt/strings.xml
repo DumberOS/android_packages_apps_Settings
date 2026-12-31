@@ -5122,4 +5122,6 @@
     <string name="content_protection_preference_subpage_info" msgid="6890886357653365489"></string>
     <string name="accessibility_setup_password_complete" msgid="6358749253318369077">"A senha foi configurada"</string>
     <string name="show_stylus_pointer_icon" msgid="1010583689203665786">"Mostrar ponteiro ao passar o cursor"</string>
+    <string name="lockscreen_disable_touch_title">Desativar a entrada tátil</string>
+    <string name="lockscreen_disable_touch_summary">Desbloqueie o telefone com o teclado antes de a entrada tátil funcionar</string>
 </resources>

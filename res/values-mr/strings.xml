@@ -5122,4 +5122,6 @@
     <string name="content_protection_preference_subpage_info" msgid="6890886357653365489"></string>
     <string name="accessibility_setup_password_complete" msgid="6358749253318369077">"पासवर्ड आता सेट केला आहे"</string>
     <string name="show_stylus_pointer_icon" msgid="1010583689203665786">"फिरवताना पॉइंटर दाखवा"</string>
+    <string name="lockscreen_disable_touch_title">टच इनपुट अक्षम करा</string>
+    <string name="lockscreen_disable_touch_summary">टच इनपुट काम करण्यापूर्वी कीपॅडने फोन अनलॉक करा</string>
 </resources>

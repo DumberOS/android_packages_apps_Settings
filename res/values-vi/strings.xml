@@ -5122,4 +5122,6 @@
     <string name="content_protection_preference_subpage_info" msgid="6890886357653365489"></string>
     <string name="accessibility_setup_password_complete" msgid="6358749253318369077">"Đã thiết lập xong mật khẩu"</string>
     <string name="show_stylus_pointer_icon" msgid="1010583689203665786">"Hiển thị con trỏ khi di chuột"</string>
+    <string name="lockscreen_disable_touch_title">Tắt nhập liệu bằng cảm ứng</string>
+    <string name="lockscreen_disable_touch_summary">Mở khóa điện thoại bằng bàn phím trước khi nhập liệu bằng cảm ứng hoạt động</string>
 </resources>

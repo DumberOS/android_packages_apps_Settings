@@ -5122,4 +5122,6 @@
     <string name="content_protection_preference_subpage_info" msgid="6890886357653365489"></string>
     <string name="accessibility_setup_password_complete" msgid="6358749253318369077">"હવે પાસવર્ડનું સેટઅપ થઈ ગયું છે"</string>
     <string name="show_stylus_pointer_icon" msgid="1010583689203665786">"લઈ જતી વખતે પૉઇન્ટર બતાવો"</string>
+    <string name="lockscreen_disable_touch_title">સ્પર્શ ઇનપુટ નિષ્ક્રિય કરો</string>
+    <string name="lockscreen_disable_touch_summary">સ્પર્શ ઇનપુટ કામ કરે તે પહેલાં કીપૅડથી ફોન અનલૉક કરો</string>
 </resources>

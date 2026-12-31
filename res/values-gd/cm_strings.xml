@@ -71,4 +71,6 @@
     <string name="wake_when_plugged_or_unplugged_summary">Cuir an sgrìn air nuair a thèid tùs cumhachd a cheangal ris no a dhì-cheangal</string>
     <string name="fast_charging_title">Teàirrdseadh luath</string>
     <string name="fast_charging_summary">Cuir à comas e ach nach adhbharaich an t-uidheam uiread de theas nuair a bhios e ’ga theàirrdseadh no ach am mair am bataraidh nas fhaide</string>
+    <string name="lockscreen_disable_touch_title">Cuir cuir-a-steach suathaidh à comas</string>
+    <string name="lockscreen_disable_touch_summary">Dì-ghlasaich am fòn leis a’ mheur-chlàr mus obraich cuir-a-steach suathaidh</string>
 </resources>

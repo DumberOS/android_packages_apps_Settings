@@ -5122,4 +5122,6 @@
     <string name="content_protection_preference_subpage_info" msgid="6890886357653365489"></string>
     <string name="accessibility_setup_password_complete" msgid="6358749253318369077">"비밀번호 설정 완료"</string>
     <string name="show_stylus_pointer_icon" msgid="1010583689203665786">"마우스 오버 중 포인터 표시"</string>
+    <string name="lockscreen_disable_touch_title">터치 입력 사용 안 함</string>
+    <string name="lockscreen_disable_touch_summary">터치 입력을 사용하기 전에 키패드로 휴대전화의 잠금을 해제하세요</string>
 </resources>

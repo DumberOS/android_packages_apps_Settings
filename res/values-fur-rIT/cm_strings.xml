@@ -120,4 +120,6 @@
     <string name="battery_design_capacity_summary">%1$d mAh</string>
     <string name="battery_maximum_capacity">Capacitât massime</string>
     <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
+    <string name="lockscreen_disable_touch_title">Disative l’ingrès tàtil</string>
+    <string name="lockscreen_disable_touch_summary">Sbloche il telefono cul tastier prime che l’ingrès tàtil al funzioni</string>
 </resources>

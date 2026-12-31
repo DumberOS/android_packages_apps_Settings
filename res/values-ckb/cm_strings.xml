@@ -120,4 +120,6 @@
     <string name="battery_design_capacity_summary">%1$d میلی ئەمپێر کاتژمێر (mAh)</string>
     <string name="battery_maximum_capacity">زۆرترین توانست</string>
     <string name="battery_maximum_capacity_summary">%1$d میلی ئەمپێر کاتژمێر (mAh) (%2$d%%)</string>
+    <string name="lockscreen_disable_touch_title">چوونەژوورەوەی دەستلێدان ناچالاک بکە</string>
+    <string name="lockscreen_disable_touch_summary">پێش کارکردنی چوونەژوورەوەی دەستلێدان، تەلەفۆنەکە بە تەختەکلیل بکەرەوە</string>
 </resources>

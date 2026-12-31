@@ -5122,4 +5122,6 @@
     <string name="content_protection_preference_subpage_info" msgid="6890886357653365489"></string>
     <string name="accessibility_setup_password_complete" msgid="6358749253318369077">"密码现已设置完成"</string>
     <string name="show_stylus_pointer_icon" msgid="1010583689203665786">"悬停时显示指针"</string>
+    <string name="lockscreen_disable_touch_title">禁用触控输入</string>
+    <string name="lockscreen_disable_touch_summary">在使用触控输入前，请先用键盘解锁手机</string>
 </resources>

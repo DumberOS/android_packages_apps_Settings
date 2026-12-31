@@ -29,4 +29,6 @@
     <string name="touchscreen_hovering_summary">Erméiglecht et, mam Fanger iwwer dem Schierm ze schwieren an den Zeiger wéi mat enger Maus ze beweegen</string>
     <string name="wake_when_plugged_or_unplugged_title">Beim Astieche waakreg maachen</string>
     <string name="wake_when_plugged_or_unplugged_summary">De Schierm uschalte wann eng Stroumquell ugeschloss oder getrennt gëtt</string>
+    <string name="lockscreen_disable_touch_title">Beréierungseingab desaktivéieren</string>
+    <string name="lockscreen_disable_touch_summary">Entsperrt d’Telefon mat der Tastatur, ier d’Beréierungseingab funktionnéiert</string>
 </resources>

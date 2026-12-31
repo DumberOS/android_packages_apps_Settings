@@ -5122,4 +5122,6 @@
     <string name="content_protection_preference_subpage_info" msgid="6890886357653365489"></string>
     <string name="accessibility_setup_password_complete" msgid="6358749253318369077">"මුරපදය දැන් පිහිටුවා ඇත"</string>
     <string name="show_stylus_pointer_icon" msgid="1010583689203665786">"සැරිසරන අතරේ දර්ශකය පෙන්වන්න"</string>
+    <string name="lockscreen_disable_touch_title">ස්පර්ශ ආදානය අක්‍රීය කරන්න</string>
+    <string name="lockscreen_disable_touch_summary">ස්පර්ශ ආදානය ක්‍රියාත්මක වීමට පෙර කීපෑඩයෙන් දුරකථනය අගුළු හරින්න</string>
 </resources>
